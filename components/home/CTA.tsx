@@ -2,7 +2,6 @@ import Image from "next/image";
 
 import {
   KeyRound,
-  MessageCircle,
   ArrowRight,
   MapPin,
   ShieldCheck,
@@ -12,6 +11,7 @@ import {
 
 import { company } from "@/data/company";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { FaWhatsapp } from "react-icons/fa";
 
 const benefits = [
   {
@@ -89,9 +89,9 @@ export default function CTA() {
               )}
               target={company.whatsapp ? "_blank" : undefined}
               rel="noopener noreferrer"
-              className="group inline-flex items-center justify-center gap-3 rounded-xl bg-primary px-8 py-4 font-bold text-secondary shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-primary-hover"
+              className="group inline-flex items-center justify-center gap-3 rounded-xl px-8 py-4 font-bold  shadow-lg transition duration-300 hover:-translate-y-1  bg-[#25D366] hover:bg-[#20BA5A] text-white"
             >
-              <MessageCircle size={23} />
+              <FaWhatsapp size={23} />
               Solicitar orçamento
               <ArrowRight
                 size={20}

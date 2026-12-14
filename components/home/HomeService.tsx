@@ -1,16 +1,10 @@
 import Image from "next/image";
 
-import {
-  CarFront,
-  House,
-  Building2,
-  MapPin,
-  MessageCircle,
-  ArrowRight,
-} from "lucide-react";
+import { CarFront, House, Building2, MapPin, ArrowRight } from "lucide-react";
 
 import { company } from "@/data/company";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { FaWhatsapp } from "react-icons/fa";
 
 const features = [
   {
@@ -116,7 +110,7 @@ export default function HomeService() {
             rel="noopener noreferrer"
             className="group mt-10 inline-flex items-center justify-center gap-3 rounded-xl bg-primary px-7 py-4 font-bold text-secondary transition hover:bg-primary-hover"
           >
-            <MessageCircle size={22} />
+            <FaWhatsapp size={22} />
             Solicitar atendimento
             <ArrowRight
               size={19}

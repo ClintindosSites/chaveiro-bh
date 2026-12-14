@@ -1,9 +1,10 @@
 import Image from "next/image";
 
-import { CheckCircle2, MapPin, MessageCircle, ShieldCheck } from "lucide-react";
+import { CheckCircle2, MapPin, ShieldCheck } from "lucide-react";
 
 import { company } from "@/data/company";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { FaWhatsapp } from "react-icons/fa";
 
 const differentials = [
   "Atendimento personalizado",
@@ -117,7 +118,7 @@ export default function About() {
               rel="noopener noreferrer"
               className="mt-9 inline-flex items-center justify-center gap-3 rounded-xl bg-primary px-7 py-4 font-bold text-secondary transition hover:bg-primary-hover"
             >
-              <MessageCircle size={22} />
+              <FaWhatsapp size={22} />
               Fale com nosso chaveiro
             </a>
           </div>

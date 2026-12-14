@@ -13,6 +13,7 @@ import {
 import { faqs } from "@/data/faq";
 import { company } from "@/data/company";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function FAQ() {
   const [activeIndex, setActiveIndex] = useState<number | null>(0);
@@ -141,9 +142,9 @@ export default function FAQ() {
             )}
             target={company.whatsapp ? "_blank" : undefined}
             rel="noopener noreferrer"
-            className="group mt-6 inline-flex items-center justify-center gap-3 rounded-xl bg-primary px-7 py-4 font-bold text-secondary transition hover:bg-primary-hover"
+            className="group mt-6 inline-flex items-center justify-center gap-3 rounded-xl  px-7 py-4 font-bold  transition bg-[#25D366] hover:bg-[#20BA5A] text-white"
           >
-            <MessageCircle size={21} />
+            <FaWhatsapp size={21} />
             Fale com nosso chaveiro
             <ArrowRight
               size={19}

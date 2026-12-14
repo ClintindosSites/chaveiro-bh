@@ -1,13 +1,8 @@
-import {
-  MapPin,
-  Navigation,
-  MessageCircle,
-  MapPinned,
-  ArrowRight,
-} from "lucide-react";
+import { MapPin, Navigation, MapPinned, ArrowRight } from "lucide-react";
 
 import { company } from "@/data/company";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function ServiceAreas() {
   return (
@@ -102,7 +97,7 @@ export default function ServiceAreas() {
               rel="noopener noreferrer"
               className="flex w-full shrink-0 items-center justify-center gap-3 rounded-xl bg-secondary px-6 py-4 font-bold text-white transition hover:bg-secondary-light sm:w-auto"
             >
-              <MessageCircle size={21} />
+              <FaWhatsapp size={21} />
               Consultar minha região
             </a>
           </div>

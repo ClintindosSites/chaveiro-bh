@@ -1,9 +1,10 @@
 import Image from "next/image";
 
-import { MapPin, MessageCircle, ArrowRight, CheckCircle2 } from "lucide-react";
+import { MapPin, ArrowRight, CheckCircle2 } from "lucide-react";
 
 import { company } from "@/data/company";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function Hero() {
   return (
@@ -92,7 +93,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="group flex items-center justify-center gap-3 rounded-xl bg-primary px-7 py-4 font-bold text-secondary transition hover:bg-primary-hover"
             >
-              <MessageCircle size={22} />
+              <FaWhatsapp size={22} />
               Solicitar atendimento
               <ArrowRight
                 size={19}
